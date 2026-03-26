@@ -1,0 +1,21 @@
+{
+	"name": "obsidian",
+	"version": "1.0.0",
+	"description": "",
+	"scripts": {
+		"lint": "npm run lint:prettier && npm run lint:stylelint",
+		"lint:prettier": "prettier . --check",
+		"lint:stylelint": "stylelint \"**/*.css\"",
+		"format": "npm run format:prettier && npm run format:stylelint",
+		"format:prettier": "prettier --write .",
+		"format:stylelint": "stylelint \"**/*.css\" --fix"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"devDependencies": {
+		"prettier": "^3.8.1",
+		"stylelint": "^16.12.0",
+		"stylelint-config-standard": "^36.0.1"
+	}
+}
